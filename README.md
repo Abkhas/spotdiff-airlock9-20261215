@@ -4,7 +4,7 @@
 
 # AIRLOCK 9 — 8 Decks, 96 Hull Breaches, 100 O2 vs the Drift: Patch for 8, Seal for 3 and Lose the Crate, or Vent-and-Weld for 14 to Save Two — Hold Bay 9 With 7 Crates or Suffocate
 
-The **manifest scan** of Bay 9 on the left, the **live camera** on the right: 48 drawn bay objects per panel — crates, tanks, pipes, valves, lamps, panels, coils, signs — and **12 hull breaches** hidden among them on every deck. Click either panel when the two pictures disagree.
+The **manifest scan** of Bay 9 on the left, the **live camera** on the right: one drawn docking bay in perspective — floor, walls, shelving racks, a crane rail, pipe mains, an airlock door — holding **48 placed objects per panel** at varied sizes: lamps hang, signs and panels sit on the wall, valves ride the pipe main, big tanks stand on the floor, crates stack in the foreground. **12 hull breaches** hide among them on every deck, and only breach spots carry a printed tag, so a renumbered tag is a thing you hunt. Click either panel when the two pictures disagree.
 
 **Finding a breach is only half the game. Closing it is priced in oxygen:**
 

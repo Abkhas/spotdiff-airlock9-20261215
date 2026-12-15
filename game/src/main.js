@@ -2,7 +2,7 @@
 // leak clock, and mirrors every marker on both panels so a find reads at a
 // glance from across the room — or shrunk onto a judge's contact sheet.
 import { newCampaign, currentDeck, clickCell, chooseFork, useScan, tickLeak } from './airlock-state.js';
-import { PANEL, cellAtPoint, cellCenter, drawBayPanel, drawMarkerRing } from './bay-scene.js';
+import { PANEL, cellAtPoint, cellCenter, cellScale, drawBayPanel, drawMarkerRing } from './bay-scene.js';
 import { drawHeadline, drawPricedStrip, drawFork, drawCampaignBoard, drawEndScreen, drawBanner, drawPaused } from './hud-overlays.js';
 import { unlockSound, playEvent } from './sound-tones.js';
 
@@ -49,7 +49,9 @@ function drawMarkers(now) {
           drawMarkerRing(ctx, panelX, cell, '#ff5147', '✕', 0);
           const { x, y } = cellCenter(panelX, cell);
           ctx.fillStyle = '#ff5147'; ctx.font = '900 10px system-ui, sans-serif';
-          ctx.textAlign = 'center'; ctx.fillText('SEALED', x, y + 38);
+          ctx.textAlign = 'center';
+          const below = y + 29 * cellScale(cell) + 13;
+          ctx.fillText('SEALED', x, below > 486 ? y - 29 * cellScale(cell) - 6 : below);
         } else if (state.pending === b) {
           drawMarkerRing(ctx, panelX, cell, '#ffd166', '?', pulse);
         }
